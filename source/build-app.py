@@ -3,6 +3,7 @@ import re,os,json,hashlib,shutil
 D=os.path.dirname(os.path.abspath(__file__));A=D+'/app/' if os.path.isdir(D+'/app') else os.path.dirname(D)+'/' # in the repository the site is the folder above
 S=open(D+'/index.html').read()
 if os.path.isdir(D+'/music'):shutil.copytree(D+'/music',A+'music',dirs_exist_ok=True);shutil.copy(D+'/logo.webp',A)
+shutil.copy(D+'/peerjs.min.js',A) # friends rooms (PeerJS, MIT licence)
 S=re.sub(r'<link rel="stylesheet" href="https://fonts[^>]+>\n','',S)
 S=S.replace('https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js','three.min.js')
 S=S.replace('<meta name="viewport"','''<link rel="stylesheet" href="fonts.css"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
