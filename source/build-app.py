@@ -6,7 +6,7 @@ if os.path.isdir(D+'/music'):shutil.copytree(D+'/music',A+'music',dirs_exist_ok=
 S=re.sub(r'<link rel="stylesheet" href="https://fonts[^>]+>\n','',S)
 S=S.replace('https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js','three.min.js')
 S=S.replace('<meta name="viewport"','''<link rel="stylesheet" href="fonts.css"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
-<meta name="theme-color" content="#2a2035"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="TCH Racing">
+<meta name="theme-color" content="#2a2035"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="TCH Racing">
 <meta property="og:image" content="https://labradorjohnkenneth5-dot.github.io/TCH-RACING-FOR-KAMOTE-ONLY/share.jpg"><meta property="og:title" content="TCH RACING (FOR KAMOTE ONLY)"><meta property="og:description" content="Race scooters on the Transcentral Highway, Cebu. Install it on your phone for free.">
 <meta name="viewport"''',1)
 S=S.replace('<button id="snd">','<button id="ins" hidden>Add to phone</button><button id="snd">',1)
