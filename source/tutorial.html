@@ -6,7 +6,7 @@
 <div id="tgo"><button id="tadd" class="red" hidden>Add to Home Screen</button><button id="tplay">Play now</button></div></div>
 <style>
 #tut{position:fixed;z-index:9;inset:0;overflow:auto;background:linear-gradient(#4a3f8f,#c2566b 55%,#ffab86);color:#fff;font:700 17px/1.4 var(--hv);user-select:none;-webkit-user-select:none}
-.tw{max-width:460px;margin:auto;padding:18px 16px 150px;display:grid;gap:14px}#tlogo .logo{height:auto;width:min(230px,64%);margin:auto}#tth{font-size:34px;text-wrap:balance;text-align:center}
+.tw{max-width:460px;margin:auto;padding:18px 16px 150px;display:grid;gap:14px}#tlogo .logo{height:auto;width:min(270px,72%);margin:auto}#tth{font-size:34px;text-wrap:balance;text-align:center}
 #tos{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#17121f66;border-radius:14px;padding:5px}#tos button{background:none;color:#fff;font:400 20px/1 Anton,Impact,sans-serif}#tos button[aria-pressed=true]{background:#fff;color:#17121f}
 #tst{list-style:none;margin:0;padding:0;display:grid;gap:12px}#tst li{background:#fff;color:#17121f;border-radius:18px;overflow:hidden}#tst svg{display:block;width:100%;height:auto;background:#e9e4f2}#tst p{margin:0;padding:11px 14px 13px;display:grid;grid-template-columns:36px 1fr;gap:10px;align-items:center}#tst p>b{font:400 22px/36px Anton,Impact,sans-serif;background:#d51f30;color:#fff;border-radius:50%;text-align:center;height:36px}#tst small{display:block;font-size:14px;color:#5b5268}
 #twarn{background:#ffd84a;color:#17121f;border-radius:16px;padding:13px 14px;display:grid;gap:10px}#twarn button{background:#17121f;color:#fff}
@@ -17,7 +17,7 @@
 <script>{
 const $=i=>document.getElementById(i),ua=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(ua)||/Macintosh/.test(ua)&&navigator.maxTouchPoints>1,phone=ios||/Android/.test(ua),inapp=/FBAN|FBAV|FB_IAB|Messenger|Instagram|TikTok|musical_ly|BytedanceWebview|Line\//i.test(ua),app=matchMedia('(display-mode:standalone),(display-mode:fullscreen)').matches||navigator.standalone||/TCHApp/.test(ua);
 document.documentElement.append($('tut')); // outside the turned page, so it stays upright
-$('tlogo').innerHTML=document.querySelector('#top .logo').outerHTML.replace('id="rd"','id="rd3"').replace('#rd)','#rd3)');
+$('tlogo').innerHTML=document.querySelector('#top .logo').outerHTML;
 const T=(x,y,t,s=15,c='#17121f',a='start')=>`<text x="${x}" y="${y}" font-size="${s}" fill="${c}" text-anchor="${a}" font-weight="700" font-family="Helvetica,Arimo,Arial,sans-serif">${t}</text>`,
 ring=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#d51f30" stroke-width="4"/>`,
 finger=(x,y)=>`<path transform="translate(${x} ${y})" d="M0 0c0-5 8-5 8 0v13l11 3c4 1 6 4 5 8l-3 13H3L-8 22c-3-4 2-8 5-5l3 3z" fill="#ffd9b8" stroke="#17121f" stroke-width="2.5" stroke-linejoin="round"/>`,
@@ -44,5 +44,5 @@ $('tcopy').onclick=async()=>{const u=location.href.split(/[?#]/)[0];try{await na
 $('tadd').onclick=async()=>{const e=ev;ev=null;draw();if(e){await e.prompt();if((await e.userChoice).outcome==='accepted')close()}};
 $('ins').hidden=!!app;
 if(!app){addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;draw()});addEventListener('appinstalled',close);if(phone&&!seen()||location.hash==='#install')open()}
-if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(r=>r.active.postMessage('music')).catch(()=>{});
 }</script>

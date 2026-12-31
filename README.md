@@ -10,3 +10,5 @@ Add it to your phone:
 - **Android:** open the link, tap Add to Home Screen, or use the browser menu (three dots).
 
 The website is the files in this folder. `source/index.html` is the game itself, and `source/build-app.py` makes the website files from it.
+
+The music in `music/` is original, made by `source/make-music.py`.
