@@ -109,17 +109,23 @@ html.ph{--tl:calc(var(--sl)/var(--u));--tr:calc(var(--sr)/var(--u));--tt:calc(va
 html.ph :is(#shop,#veh,#who,#net,#mon){padding:calc(8px + var(--tt)) calc(10px + var(--tr)) calc(8px + var(--tb)) calc(10px + var(--tl))}
 html.ph #chg{padding:0 8px!important;font-size:13px;line-height:1.1;white-space:normal;width:82px!important}html.ph #name{font-size:24px;white-space:nowrap;min-width:0;text-align:center;flex:1}html.ph #name span{display:none}
 html.ph #sts{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}html.ph #sts svg{display:none}html.ph #sts button{padding:5px 5px;min-height:42px;justify-content:center;text-align:center}html.ph #sts span{font-size:14px!important;letter-spacing:0;line-height:1.15;white-space:nowrap}html.ph #sts small{font-size:11.5px;margin-top:1px}html.ph #mos button{min-height:36px;padding:4px 0}html.ph :is(#evs,#gqs) button{min-height:40px;padding-block:3px}html.ph #p1{gap:7px}html.ph #p1 #mos{gap:5px}
-html.ph .two button{min-width:0;font-size:14px;line-height:1.2;overflow:hidden}html.ph #top{flex-wrap:wrap;justify-content:flex-end}html.ph #top h1{margin-right:auto;flex:none}html.ph #top{padding-left:104px;min-height:96px;align-content:flex-start;box-sizing:border-box}html.ph #top h1{position:absolute;left:0;top:-4px}html.ph #top .logo{width:auto;height:100px;max-width:none;max-height:none}#load .logo,html.ph #load .logo{width:auto;height:calc(var(--ih,100vh)*.66);max-height:440px;max-width:86%;object-fit:contain}html:not(.ph) #top{align-items:flex-start}html:not(.ph) #top .logo{height:124px;margin-top:-4px}html.ph #top::after{content:'';order:5;flex:0 0 100%;height:0}html.ph #top #ins{order:6;margin-left:auto}html.ph #top #nmb{margin-left:0!important}html.ph #top #nmb{order:7;flex:0 1 auto;min-width:0;position:static;min-height:38px;max-width:190px;overflow:hidden;text-overflow:ellipsis}html.slim #place{display:none}
+html.ph .two button{min-width:0;font-size:14px;line-height:1.2;overflow:hidden}html.ph #top{flex-wrap:wrap;justify-content:flex-end}html.ph #top h1{margin-right:auto;flex:none}html.ph #top{padding-left:104px;min-height:96px;align-content:flex-start;box-sizing:border-box}html.ph #top h1{position:absolute;left:0;top:-4px}html.ph #top .logo{width:auto;height:100px;max-width:none;max-height:none}#load .logo,html.ph #load .logo{width:auto;height:calc(var(--ih,100vh)*.66);max-height:440px;max-width:86%;object-fit:contain}html:not(.ph) #top{align-items:flex-start}html:not(.ph) #top .logo{height:124px;margin-top:-4px}html.ph #top::after{content:'';order:5;flex:0 0 100%;height:0}html.ph #top #ins{order:6;margin-left:auto}html.ph #top #nmb{margin-left:0!important}html.ph #top #nmb{order:7;flex:0 1 auto;min-width:0;position:relative;right:auto;top:auto;min-height:38px;max-width:190px;overflow:hidden;text-overflow:ellipsis}html.slim #place{display:none}
 @media(max-height:860px){html:not(.ph) #sts{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}html:not(.ph) #sts svg{display:none}html:not(.ph) #sts button{padding:5px 8px;justify-content:center;text-align:center}html:not(.ph) #sts span{font-size:16px!important}html:not(.ph) #p1 h3{display:none}}html:not(.ph) #garage{max-height:calc(100% - 96px)}#vcl{width:auto}#top{flex-wrap:wrap}#nmb{margin-left:auto;min-height:44px;border-radius:12px;padding:0 14px;font:700 14px Helvetica,Arimo,Arial,sans-serif}.ph #nmb{position:absolute;right:0;top:calc(100% + 8px);min-height:40px}#who{position:fixed;top:0;right:0;bottom:0;left:0;z-index:40;background:#0d0a14c9;display:grid;place-items:center;padding:12px}#who[hidden],#pod[hidden]{display:none}#who form{background:#17121ff5;color:#fff;border:1px solid #ffffff2e;border-radius:22px;padding:20px;width:min(420px,100%);display:grid;gap:10px}#who h2{font:400 26px Anton,Impact,sans-serif;margin:0}#who p{margin:0;font:700 14px Helvetica,Arimo,Arial,sans-serif;opacity:.85}#who input{height:50px;border-radius:12px;border:2px solid #ffffff55;background:#fff;color:#15161a;font:700 18px Helvetica,Arimo,Arial,sans-serif;padding:0 14px;width:100%;box-sizing:border-box}#who button{height:50px;border:0;border-radius:12px;background:linear-gradient(#ff4b57,#d51f30);color:#fff;font:400 20px Anton,Impact,sans-serif}#pod{position:fixed;top:0;right:0;bottom:0;left:0;z-index:8;color:#fff;text-align:center;text-shadow:0 2px 14px #000c;cursor:pointer}#pod h2{font:400 clamp(30px,5.4vw,58px)/1.1 Anton,Impact,sans-serif;margin:max(16px,3vh) 16px 0}#pod p{position:absolute;left:0;right:0;bottom:16px;margin:0;font:700 16px Helvetica,Arimo,Arial,sans-serif}#std{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:column;grid-template-rows:repeat(3,auto);gap:5px 8px;font:700 14px Helvetica,Arimo,Arial,sans-serif;text-align:left}#std[hidden]{display:none}#std div{display:grid;grid-template-columns:22px 1fr auto;gap:6px;align-items:center;background:#ffffff14;border-radius:10px;padding:6px 9px}#std div.me{background:#fff;color:#15161a}#std b{font:400 19px Anton,Impact,sans-serif}#std i{display:block;font-style:normal;font-size:12px;opacity:.78}#dlg:has(#std:not([hidden]))>div{width:min(600px,100%)!important}#skp{position:absolute;right:24px;bottom:16%;color:#fff;font:700 15px Helvetica,Arimo,Arial,sans-serif;text-shadow:0 1px 6px #000c;display:none}.film #hud #skp{display:block;visibility:visible}@media(max-width:560px){html:not(.rot) #vli{grid-template-columns:repeat(2,minmax(0,1fr))}}.ph #vli .sb{display:none}.ph #vli b{font-size:19px}.ph #vli button{padding:4px 6px 8px}.ph #vli img{aspect-ratio:8/4.6}#hud #time{right:126px;background:none;border:0;text-shadow:0 1px 6px #000b}
 #hud .pad{display:none}.tc #hud .pad{display:block;position:static}.tc #hud .pad button,.tc #hud #sk button{position:absolute;width:calc(var(--d)*var(--z)*1px);height:calc(var(--d)*var(--z)*1px);bottom:calc((var(--y) - var(--d)/2)*var(--z)*1px);font-size:calc(12.5px*var(--z))}
 .tc #hud #pr button,.tc #hud #sk button{right:calc((var(--x) - var(--d)/2)*var(--z)*1px)}.tc #hud #pl button{left:calc((var(--x) - var(--d)/2)*var(--z)*1px);--d:88;--y:64}.tc #hud #sk{position:static}.tc #sk small{display:none}.tc #hud #sk button{--d:72;font-size:calc(11.5px*var(--z));gap:1px;padding-bottom:calc(5px*var(--z))}
 #pl [data-k=l]{--x:62}#pl [data-k=r]{--x:164}#pl svg{width:48%}#pr svg:not(.ring){width:36%}#gas svg{width:40%!important}
-#brk{--d:70;--x:174;--y:50}#nos{--d:70;--x:147;--y:134}#gas{--d:104;--x:68;--y:68}#sk [data-k3="1"]{--x:229;--y:122}#sk [data-k3="2"]{--x:178;--y:216}#sk [data-k3="3"]{--x:90;--y:212}
+#brk{--d:70;--x:174;--y:50}#nos{--d:70;--x:147;--y:134}#gas{--d:104;--x:68;--y:68}#rpd{--d:62;--x:251;--y:46}#sk [data-k3="1"]{--x:229;--y:122}#sk [data-k3="2"]{--x:178;--y:216}#sk [data-k3="3"]{--x:90;--y:212}
 .tc #hud #gas{background:#14121966;border:2px solid #ffffffd9;font-size:calc(15px*var(--z))}.tc #hud #nos{border-color:transparent}#nos .ring{position:absolute;inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px);transform:rotate(-90deg);stroke:#ffffff59}#nos #nring{stroke:#ff4b57;stroke-width:5}
 .tc #hud #ms{width:46px;padding:0;justify-content:center;right:16px}.tc #ms span,.tc #track{display:none}
 .ph #hud #vw,.ph #hud #pz{top:8px}.ph #hud #ms{top:62px}.ph #hud #time{top:10px}.ph #pol{right:80px;top:62px;width:108px}.ph #place{top:14px}.ph #say{top:calc(50px*var(--z));font-size:calc(36px*var(--z));left:90px;right:90px}.ph #trk{top:calc(98px*var(--z));font-size:15px;padding:4px 12px}.ph.gukod #say,.ph .gukod #say{top:calc(98px*var(--z))}.ph #spd{transform:translateX(-50%) scale(calc(.78*var(--z)))}.tc .pc{display:none!important}.tc .mb{display:block!important}.tc #p3 dl .mb:not(dd){display:grid!important}.ph:not(.film) #cap{bottom:calc(122px*var(--z))}.ph #chs{top:42px}
 html.ph #top{top:calc(10px + var(--tt));left:calc(12px + var(--tl));right:calc(47% + 22px + var(--tr))}html.ph #garage{top:calc(10px + var(--tt));right:calc(12px + var(--tr));bottom:calc(10px + var(--tb))}html.ph #hd{left:calc(12px + var(--tl));right:calc(47% + 22px + var(--tr));bottom:calc(10px + var(--tb))}html.ph #dlg{padding:calc(8px + var(--tt)) calc(8px + var(--tr)) calc(8px + var(--tb)) calc(8px + var(--tl))}
 html{background:#2a2035}#hlp{position:fixed;z-index:99;top:0;left:0;right:0;bottom:0;overflow:auto;background:#2a2035;color:#fff;padding:24px;text-align:center;font:700 17px/1.45 Helvetica,Arial,sans-serif}#hlp div{max-width:460px;margin:0 auto}#hlp h2{font-size:26px;margin:0 0 10px}#hlp p{margin:0 0 16px}#hlp a,#hlp button{display:block;width:100%;box-sizing:border-box;margin:0 0 10px;padding:15px;border:0;border-radius:14px;background:#fff;color:#17121f;font:700 18px/1.2 Helvetica,Arial,sans-serif;text-decoration:none;cursor:pointer}#hlp .red{background:#d51f30;color:#fff}#ltip{max-width:420px;margin:14px auto 0!important;font-size:14px}
+#npl.many{grid-template-columns:repeat(auto-fill,minmax(118px,1fr))!important;display:grid!important}#npl.many button{padding-left:10px;padding-right:6px}#ngo{position:sticky;bottom:0;z-index:2;box-shadow:0 -8px 18px #17121f}
+#dlg #std{grid-auto-flow:row!important;grid-template-rows:none!important;grid-template-columns:repeat(auto-fill,minmax(172px,1fr))!important}#std>*{min-width:0}#std b,#std span{overflow:hidden;text-overflow:ellipsis}
+#toast{position:absolute;z-index:60;left:50%;top:calc(14px + var(--tt,0px));transform:translateX(-50%);background:#17121f;color:#fff;border-radius:999px;padding:11px 20px;font-size:16px;white-space:nowrap;box-shadow:0 6px 22px #0006;pointer-events:none}button[aria-disabled=true]{opacity:.5}
+/* the part of a small button that feels the finger is bigger than what you see */
+:where(html.tc) :where(button){position:relative}html.tc #top button::after,html.tc .pane button::after,html.tc #tabs button::after,html.tc #cus button::after,html.tc .row button::after,html.tc #dlg button::after,html.tc #hud #pz::after,html.tc #hud #vw::after,html.tc #hud #ms::after,html.tc #hud #mic::after{content:'';position:absolute;top:-4px;right:-3px;bottom:-4px;left:-3px}
+html.tc :is(#mix,.mix,#dlg) input[type=range]{min-height:calc(36px/var(--u))}html.ph :is(#mos,#evs,#sts,#tabs,#top,.pane,#dlg,.row,#cus) button,html.ph :is(#dlg,.pane) select{min-height:calc(37px/var(--u))!important}html.ph #mos button{min-width:calc(38px/var(--u))}html.tc #mos button{padding-left:12px;padding-right:12px}
 </style></head><body>
 <div id="hlp" role="alertdialog" aria-labelledby="hlt" hidden><div><h2 id="hlt"></h2><p id="hlm"></p><a id="hlo" class="red" hidden>Open in Chrome</a><button id="hlr">Try again</button><button id="hlc">Copy the link</button></div></div>
 <script>(function() {
@@ -273,7 +279,7 @@ fit();
  <div id="p1" class="pane" hidden><div><h3>Real road</h3><div id="sts"></div></div><div><h3>Mood</h3><div id="mos"></div></div><div><h3>Difficulty</h3><div id="evs"></div></div><div><h3>Graphics (if the game lags, pick Fast)</h3><div id="gqs"></div></div></div>
  <div id="p2" class="pane" hidden><div id="mli"></div><div class="two"><button id="madd"><small>From your device</small>Add songs</button><button id="mpl"><small>Now playing</small>Nothing yet</button></div><input id="mf" type="file" accept="audio/*,.mp3" multiple hidden>
   <div class="mix"><span><b>Motor and coins</b><b id="mxv"></b><b>Music</b></span><input id="mx" type="range" min="0" max="100" aria-label="Balance between motor sounds and music"></div><div><h3>Takas and sibak sound</h3><select id="msd" aria-label="Takas and sibak sound"></select></div></div>
- <div id="p3" class="pane" hidden><dl><div><dt>Play with friends</dt><dd>One player taps Make a room and gets a code. The others type that code and join. Race 1v1, 2v2, 3v3 or everyone together, up to 6 riders. All of you need internet.</dd></div><div><dt>Mic</dt><dd>In a room, tap Turn mic on and allow the microphone. Your friends hear you in the room and in the race. Tap the mic button again to mute. Use earphones for the best sound.</dd></div><div><dt>Customize</dt><dd>Motor: concepts, mags, tyres, shocks, seats, pipes, brakes, levers, mirrors and paint. Tap a part to try it on, then buy it. Parts you own fit any motorcycle. Rider: face, hair, skin, glasses and clothes.</dd></div><div><dt>Montage</dt><dd>Makes an 11 second video or a photo of your motorcycle for FB and IG. Choose 9:16 for stories or 16:9 for wide posts, pick a place, light and song, then share it or save it.</dd></div><div><dt>Semplang</dt><dd>Hit a car and your rider flies off, gets up, runs back and rides again. It costs about 4 seconds.</dd></div><div><dt>Shop</dt><dd>Spend your prize money on jerseys, TCH apparel, racing suits, helmets, motor parts and a backride. Change vehicle shows every motorcycle and its price.</dd></div><div><dt>Gas</dt><dd class="pc">Hold W or the up arrow. Let go to slow down and stop.</dd><dd class="mb">Hold the screen or the Gas button. Let go to slow down and stop.</dd></div><div><dt>Steer</dt><dd class="pc">A and D, or left and right.</dd><dd class="mb">The two arrows on the left. You can slide your thumb between them.</dd></div><div><dt>Brake, turbo</dt><dd class="pc">S or down, and Space. C changes the camera, up to the handlebar view. N changes the song.</dd><dd class="mb">The buttons beside Gas. The camera button changes the view, up to the handlebar view.</dd></div><div><dt>Skills</dt><dd class="pc">1 Superman, 2 Wheelie, 3 Standing. Press again to stop and bank the money. Only on straight road, or you fall.</dd><dd class="mb">Tap a round skill button to start, and tap again to stop and bank the money. Only on straight road, or you fall.</dd></div><div><dt>Knee drag</dt><dd>Lean hard into a fast curve and your rider drops the knee by itself, with sparks and fire. The longer you hold it, the more money and turbo you get.</dd></div><div><dt>Sibak</dt><dd>Pass close to another rider for money and turbo. Your rider looks back and points: leeg ang tama!</dd></div><div><dt>Mamitikay</dt><dd>Photographers by the road take your picture. Do a skill as you pass for more money. Your photos wait at the finish, and you can save them to your gallery.</dd></div><div><dt>Checkpoint</dt><dd>Stop to be cleared, or takas and outrun the LTO for 26 seconds.</dd></div></dl></div>
+ <div id="p3" class="pane" hidden><dl><div><dt>Play with friends</dt><dd>One player taps Make a room and gets a code. The others type that code and join. Race 1v1, 2v2, up to 5v5 or everyone together, up to 10 riders. All of you need internet.</dd></div><div><dt>Rapid fire</dt><dd>Hold Rapid (or R on a keyboard) for bangs and flames from your pipe. Every pipe sounds different. A better pipe also crackles when you let go of the gas.</dd></div><div><dt>Mic</dt><dd>In a room, tap Turn mic on and allow the microphone. Your friends hear you in the room and in the race. Tap the mic button again to mute. Use earphones for the best sound.</dd></div><div><dt>Customize</dt><dd>Motor: concepts, mags, tyres, shocks, seats, pipes, brakes, levers, mirrors and paint. Tap a part to try it on, then buy it. Parts you own fit any motorcycle. Rider: face, hair, skin, glasses and clothes.</dd></div><div><dt>Montage</dt><dd>Makes an 11 second video or a photo of your motorcycle for FB and IG. Choose 9:16 for stories or 16:9 for wide posts, pick a place, light and song, then share it or save it.</dd></div><div><dt>Semplang</dt><dd>Hit a car and your rider flies off, gets up, runs back and rides again. It costs about 4 seconds.</dd></div><div><dt>Shop</dt><dd>Spend your prize money on jerseys, TCH apparel, racing suits, helmets, motor parts and a backride. Change vehicle shows every motorcycle and its price.</dd></div><div><dt>Gas</dt><dd class="pc">Hold W or the up arrow. Let go to slow down and stop.</dd><dd class="mb">Hold the screen or the Gas button. Let go to slow down and stop.</dd></div><div><dt>Steer</dt><dd class="pc">A and D, or left and right.</dd><dd class="mb">The two arrows on the left. You can slide your thumb between them.</dd></div><div><dt>Brake, turbo</dt><dd class="pc">S or down, and Space. C changes the camera, up to the handlebar view. N changes the song.</dd><dd class="mb">The buttons beside Gas. The camera button changes the view, up to the handlebar view.</dd></div><div><dt>Skills</dt><dd class="pc">1 Superman, 2 Wheelie, 3 Standing. Press again to stop and bank the money. Only on straight road, or you fall.</dd><dd class="mb">Tap a round skill button to start, and tap again to stop and bank the money. Only on straight road, or you fall.</dd></div><div><dt>Knee drag</dt><dd>Lean hard into a fast curve and your rider drops the knee by itself, with sparks and fire. The longer you hold it, the more money and turbo you get.</dd></div><div><dt>Sibak</dt><dd>Pass close to another rider for money and turbo. Your rider looks back and points: leeg ang tama!</dd></div><div><dt>Mamitikay</dt><dd>Photographers by the road take your picture. Do a skill as you pass for more money. Your photos wait at the finish, and you can save them to your gallery.</dd></div><div><dt>Checkpoint</dt><dd>Stop to be cleared, or takas and outrun the LTO for 26 seconds.</dd></div></dl></div>
  <div id="cus" hidden><div class="row" id="cuh"><h2 id="cut"></h2><button id="cud">Done</button></div><div id="cub" role="tablist"></div><div id="cug"></div><div id="cuf"><p id="cum" role="status"></p><button id="cuy" class="red">Buy</button></div></div>
  <div id="go"><button id="race" class="red">Race</button><button id="fr">Play with friends</button></div>
 </section>
@@ -282,7 +288,7 @@ fit();
  <div id="say" class="big" aria-live="polite"></div><div id="trk" class="big gls" hidden></div><div id="spd" class="big"><svg viewBox="0 0 176 132"><path d="M22 118A74 74 0 1 1 154 118" stroke="#0007" stroke-width="13"/><path id="arc" d="M22 118A74 74 0 1 1 154 118" stroke="#fff" stroke-width="7" pathLength="100" stroke-dasharray="0 200"/><path d="M36 112A59 59 0 1 1 140 112" stroke="#0006" stroke-width="6"/><path id="narc" d="M36 112A59 59 0 1 1 140 112" stroke="#f0303f" stroke-width="5" pathLength="100" stroke-dasharray="0 200"/></svg><span id="kph">0</span><small>km/h</small><div id="nb"><b></b></div></div>
  <div id="sk"><button data-k3="1"><svg viewBox="-6 -2 66 48" aria-hidden="true"><circle cx="13" cy="38" r="6"/><circle cx="49" cy="38" r="6"/><path class="f" d="M5 25l3-2h21l6 11h5l3-15 4 1-1 9 3 5-6 2-3 3H22l-4-6-9-1z"/><path d="M44 21l-3-7-4-1"/><path class="b" d="M37 13l-15-3-24-3M36 12l4 3"/><circle class="f" cx="42" cy="6.5" r="4.6"/></svg><span>Superman</span><small>1</small></button><button data-k3="2"><svg viewBox="-2 -12 66 58" aria-hidden="true"><g transform="rotate(-34 13 38)"><circle cx="13" cy="38" r="6"/><circle cx="49" cy="38" r="6"/><path class="f" d="M5 25l3-2h21l6 11h5l3-15 4 1-1 9 3 5-6 2-3 3H22l-4-6-9-1z"/><path d="M44 21l-3-7-4-1"/><path class="b" d="M21 22l6-11 11 4M21 22l11 1 3 9"/><circle class="f" cx="30" cy="4.5" r="4.6"/></g></svg><span>Wheelie</span><small>2</small></button><button data-k3="3"><svg viewBox="-2 -17 66 63" aria-hidden="true"><circle cx="13" cy="38" r="6"/><circle cx="49" cy="38" r="6"/><path class="f" d="M5 25l3-2h21l6 11h5l3-15 4 1-1 9 3 5-6 2-3 3H22l-4-6-9-1z"/><path d="M44 21l-3-7-4-1"/><path class="b" d="M17 22l3-13 5 13M20 9l1-11M5-4l16 3 16-3"/><circle class="f" cx="21" cy="-10" r="4.6"/></svg><span>Stand</span><small>3</small></button></div>
  <div class="pad" id="pl"><button data-k="l" aria-label="Steer left"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5l-7 7 7 7"/></svg></button><button data-k="r" aria-label="Steer right"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5l7 7-7 7"/></svg></button></div>
- <div class="pad" id="pr"><button data-k="b" id="brk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5.6"/><path d="M4.6 5.4a10 10 0 000 13.2M19.4 5.4a10 10 0 010 13.2"/></svg><span>Brake</span></button><button data-k="n" id="nos"><svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48"/><circle id="nring" cx="50" cy="50" r="48" pathLength="100" stroke-dasharray="0 200"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path class="f" d="M13.6 2.5L5 13.6h5.6L9.4 21.5 19 9.8h-6.1z"/></svg><span>Turbo</span></button><button data-k="g" id="gas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 12.5L12 6l6.5 6.5M5.5 18.5L12 12l6.5 6.5"/></svg><span>Gas</span></button></div></div>
+ <div class="pad" id="pr"><button data-k="b" id="brk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5.6"/><path d="M4.6 5.4a10 10 0 000 13.2M19.4 5.4a10 10 0 010 13.2"/></svg><span>Brake</span></button><button data-k="f" id="rpd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 15.500h9.500a3.500 3.500 0 000-7H2.500z"/><path class="f" d="M17 7.500l1 2.800 3.500-1.300-1.700 3 1.700 3-3.500-1.300-1 2.800-1-3.200-.700-1.300.700-1.300z"/></svg><span>Rapid</span></button><button data-k="n" id="nos"><svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48"/><circle id="nring" cx="50" cy="50" r="48" pathLength="100" stroke-dasharray="0 200"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path class="f" d="M13.6 2.5L5 13.6h5.6L9.4 21.5 19 9.8h-6.1z"/></svg><span>Turbo</span></button><button data-k="g" id="gas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 12.5L12 6l6.5 6.5M5.5 18.5L12 12l6.5 6.5"/></svg><span>Gas</span></button></div></div>
 <div id="dlg" hidden><div><h2 id="dt"></h2><p id="dm"></p><div id="std" hidden></div><div id="pho" hidden></div><div id="pmu" hidden><select id="psg" aria-label="Song"></select><div class="mix"><span><b>Motor</b><b>Music</b></span><input id="pmx" type="range" min="0" max="100" aria-label="Balance between motor sounds and music"></div></div><button id="d1" class="red"></button><button id="d2">Back to garage</button></div></div>
 <div id="big" role="dialog" aria-label="Photo" hidden><img id="bigi" alt=""><div><button id="bigs" class="red">Save to gallery</button><button id="bigx">Close</button><p id="bigh" hidden>Tap Save Image on the next screen.</p></div></div>
 <div id="veh" role="dialog" aria-label="Change vehicle" hidden><div><div class="row"><h2>Change vehicle</h2><button id="vcl">Close</button></div><div id="vli"></div></div></div>
@@ -292,6 +298,7 @@ fit();
 <div id="nh"><div><h3>Make a room</h3><p>You get a code. Send it to your friends.</p><button id="nmk" class="rd">Make a room</button></div><form id="nf"><h3>Join a room</h3><p>Type the code your friend sent you.</p><input id="nco" inputmode="numeric" autocomplete="off" maxlength="4" placeholder="331" aria-label="Room code"><button class="rd" type="submit">Join</button></form></div>
 <div id="nr" hidden><div id="nl"><p>Room code</p><b id="ncd"></b><p id="nvs"></p><button id="nsh">Send to friends</button><button id="nlv">Leave room</button></div><div id="nc"><div id="npl"></div><div id="nop"><label>Place<select id="nst"></select></label><label>Weather<select id="nmo"></select></label><label>Game<select id="ntm"><option value="0">Solo race</option><option value="1">Red vs Blue</option></select></label><label>Speed<select id="nfa"><option value="1">Equal</option><option value="0">Own upgrades</option></select></label></div><div id="nvo"><button id="nmi" class="off">Turn mic on</button><button id="nvm" aria-pressed="true">Hear friends</button></div><button id="ngo" class="rd">Start race</button></div></div></div></div>
 <div id="shop" role="dialog" aria-label="Shop" hidden><div><div class="row"><h2>Shop</h2><span id="sca"></span><button id="scl">Close</button></div><div id="stb"></div><p id="smg" role="status"></p><div id="sli"></div></div></div>
+<div id="toast" role="status" hidden></div>
 <div id="load"><h1><img class="logo" src="logo.webp" width="896" height="900" alt="TCH Racing, for kamote only"></h1><p id="lm">Paving the highway&hellip;</p><p id="ltip" hidden></p></div>
 <script>if (TG.inapp) {
   ltip.textContent = "If the screen stays blank, tap the three dots and open this link in " + (/iP(hone|ad|od)/.test(navigator.userAgent) ? "Safari" : "Chrome") + ".";
@@ -2337,7 +2344,7 @@ fit();
           const p = at(s);
           return [(p.x - (a + b) / 2) * z + 60, (p.z - (c + d) / 2) * z + 60];
         };
-        $("map").innerHTML = '<polyline points="' + Q.filter((p, i) => i % 6 === 0).map((p) => mapAt(p.s).map((v) => v.toFixed(1))).join(" ") + '"/>' + '<circle r="3"/>'.repeat(5) + '<circle class="cp" r="3.5"/><circle class="me" r="5"/>';
+        $("map").innerHTML = '<polyline points="' + Q.filter((p, i) => i % 6 === 0).map((p) => mapAt(p.s).map((v) => v.toFixed(1))).join(" ") + '"/>' + '<circle r="3"/>'.repeat(9) + '<circle class="cp" r="3.5"/><circle class="me" r="5"/>';
         const o = mapAt(CK);
         const e = $("map").querySelector(".cp");
         e.setAttribute("cx", o[0]);
@@ -3943,7 +3950,25 @@ fit();
       ["K", 0.19, [[0.2, 1.02], [0.28, 1.1], [0.4, 1.12], [0.53, 1.02], [0.5, 0.95], [0.34, 0.96]]]
     ];
     const HL = (x, y, s = 1, d = 0) => [["N", [[-0.2, 0.05], [-0.04, 0.036], [0.07, -0.03], [0.045, -0.07], [-0.05, -0.05]], 6e-3], ["H", [[-0.18, 0.047], [-0.04, 0.034], [0.052, -0.02], [0.03, -0.02], [-0.05, 0.02], [-0.16, 0.036]], 85e-4], ["H", [[-0.07, 0], [0, -8e-3], [0.036, -0.038], [0.012, -0.048], [-0.044, -0.03]], 85e-4]].map(([m, p, o]) => [m, p.map(([a, b]) => [x + (a * Math.cos(d) - b * Math.sin(d)) * s, y + (a * Math.sin(d) + b * Math.cos(d)) * s]), o]);
+    MM.sky = mat("#1c9be0", 0.25, 0.35);
+    SH_.mio = [
+      ["K", 0.21, [[-0.86, 0.88], [-0.62, 0.84], [-0.3, 0.76], [0, 0.7], [0.05, 0.6], [0, 0.36], [-0.1, 0.3], [-0.3, 0.42], [-0.58, 0.6], [-0.8, 0.78]]],
+      ["P", 0.235, [[-0.78, 0.85], [-0.52, 0.8], [-0.3, 0.69], [-0.2, 0.55], [-0.09, 0.32], [-0.16, 0.33], [-0.34, 0.5], [-0.56, 0.64], [-0.7, 0.75]]],
+      ["S", 0.27, [[-0.76, 0.91], [-0.5, 0.93], [-0.28, 0.88], [-0.1, 0.87], [0.06, 0.84], [0.11, 0.75], [-0.05, 0.7], [-0.4, 0.78], [-0.72, 0.85]]],
+      ["B", 0.3, [[-0.16, 0.36], [-0.04, 0.37], [0.1, 0.28], [0.36, 0.28], [0.38, 0.18], [-0.1, 0.18]]],
+      ["B", 0.33, [[0.2, 0.94], [0.28, 0.95], [0.42, 0.5], [0.42, 0.2], [0.34, 0.2], [0.3, 0.5], [0.24, 0.75]]],
+      ["K", 0.37, [[0.36, 0.56], [0.5, 0.56], [0.56, 0.5], [0.47, 0.3], [0.42, 0.2], [0.385, 0.23]]],
+      ["V", 0.39, [[0.23, 0.93], [0.35, 0.97], [0.5, 0.86], [0.64, 0.72], [0.7, 0.6], [0.62, 0.55], [0.46, 0.62], [0.35, 0.6], [0.33, 0.4], [0.38, 0.2], [0.34, 0.2], [0.26, 0.42], [0.27, 0.7]]],
+      ["P", 0.385, [[0.32, 0.58], [0.46, 0.6], [0.52, 0.54], [0.4, 0.44], [0.35, 0.42]]],
+      ["P", 0.27, [[0.44, 0.9], [0.53, 0.86], [0.66, 0.7], [0.62, 0.68], [0.48, 0.8]]],
+      ["P", 0.32, [[0.12, 1], [0.2, 1.07], [0.34, 1.1], [0.5, 1], [0.44, 0.94], [0.34, 0.9], [0.2, 0.95]]],
+      ["K", 0.13, [[0.14, 1.05], [0.24, 1.11], [0.34, 1.11], [0.24, 1.06]]],
+      ["B", 0.16, [[-0.95, 0.96], [-0.9, 0.98], [-0.72, 0.92], [-0.72, 0.88], [-0.86, 0.91]]]
+    ];
+    SH_.wave = [["P", 0.2, [[-0.904, 0.902], [-0.774, 0.853], [-0.582, 0.711], [-0.382, 0.667], [-0.212, 0.556], [-0.042, 0.494], [0.103, 0.476], [0.122, 0.346], [-0.088, 0.334], [-0.218, 0.395], [-0.366, 0.482], [-0.521, 0.587], [-0.675, 0.717], [-0.823, 0.816]]], ["K", 0.17, [[-0.227, 0.686], [-0.063, 0.655], [-0.088, 0.513], [-0.205, 0.55], [-0.298, 0.618]]], ["S", 0.235, [[-0.786, 0.862], [-0.582, 0.846], [-0.397, 0.819], [-0.181, 0.735], [-0.07, 0.704], [-0.088, 0.643], [-0.224, 0.612], [-0.382, 0.67], [-0.567, 0.735], [-0.718, 0.797]]], ["P", 0.34, [[0.239, 0.939], [0.301, 0.859], [0.382, 0.834], [0.437, 0.754], [0.462, 0.63], [0.4, 0.476], [0.289, 0.334], [0.246, 0.142], [0.128, 0.117], [0.079, 0.247], [0.085, 0.402], [0.153, 0.513], [0.283, 0.609], [0.301, 0.711], [0.258, 0.809]]], ["P", 0.24, [[0.32, 0.853], [0.419, 0.809], [0.48, 0.655], [0.456, 0.5], [0.375, 0.414], [0.307, 0.624]]], ["P", 0.27, [[0.171, 0.989], [0.246, 1.057], [0.369, 1.038], [0.437, 0.97], [0.406, 0.921], [0.298, 0.902], [0.209, 0.927]]], ["B", 0.12, [[0.141, 1.007], [0.264, 1.075], [0.344, 1.05], [0.252, 1.019]]], ["K", 0.14, [[-0.922, 0.809], [-0.799, 0.778], [-0.675, 0.686], [-0.922, 0.562], [-0.953, 0.609], [-0.848, 0.723]]]];
     const DT_ = {
+      mio: [...HL(0.64, 0.67, 1, -0.1), ["A", [[-0.62, 0.77], [-0.4, 0.7], [-0.27, 0.6], [-0.3, 0.58], [-0.44, 0.66]], 4e-3], ["R", ln([[-0.6, 0.735], [-0.42, 0.655], [-0.3, 0.56]], 4e-3), 4e-3], ["W", ln([[-0.74, 0.845], [-0.52, 0.79], [-0.31, 0.69]], 6e-3), 4e-3], ["A", [[0.35, 0.54], [0.45, 0.57], [0.47, 0.54], [0.37, 0.49]], 4e-3], ["A", [[0.49, 0.83], [0.54, 0.81], [0.52, 0.76], [0.48, 0.78]], 4e-3], ["K", ln([[0.16, 1], [0.3, 1.02], [0.46, 0.98]], 4e-3), 4e-3]],
+      wave: [...HL(0.5, 0.95, 0.8, 0.1), ["A", [[-0.706, 0.741], [-0.521, 0.643], [-0.304, 0.556], [-0.119, 0.463], [-0.335, 0.513], [-0.551, 0.612]], 4e-3], ["A", [[-0.49, 0.667], [-0.298, 0.636], [-0.088, 0.476], [-0.212, 0.531]], 4e-3], ["O", [[-0.382, 0.587], [-0.227, 0.544], [-0.073, 0.445], [-0.212, 0.482]], 5e-3], ["R", [[-0.273, 0.513], [-0.134, 0.463], [-0.057, 0.408], [-0.181, 0.439]], 5e-3], ["A", [[0.344, 0.809], [0.406, 0.772], [0.437, 0.667], [0.394, 0.717]], 4e-3]],
       click: [...HL(0.67, 0.75, 1), ["K", ln([[0.36, 0.7], [0.5, 0.72], [0.68, 0.68]], 6e-3), 4e-3], ["K", ln([[-0.68, 0.8], [-0.45, 0.72], [-0.18, 0.645], [0.02, 0.61]], 6e-3), 4e-3], ["A", [[0.4, 0.86], [0.56, 0.82], [0.6, 0.79], [0.44, 0.81]], 5e-3], ["A", [[-0.62, 0.79], [-0.3, 0.67], [-0.1, 0.63], [-0.1, 0.61], [-0.34, 0.64]], 4e-3], ["B", [[0.42, 0.5], [0.45, 0.52], [0.43, 0.38], [0.41, 0.36]], 4e-3]],
       aerox: [...HL(0.69, 0.81, 1, -0.1), ["K", ln([[0.38, 0.72], [0.52, 0.7], [0.68, 0.745]], 5e-3), 4e-3], ["K", [[0.34, 0.6], [0.44, 0.58], [0.42, 0.5], [0.36, 0.45]], 4e-3], ["K", ln([[-0.28, 0.72], [0, 0.625], [0.24, 0.66]], 5e-3), 4e-3], ["G", ln([[-0.1, 0.44], [0.05, 0.41], [0.17, 0.35]], 6e-3), 6e-3]],
       nmax: [...HL(0.68, 0.78, 1.05, -0.12), ["K", [[-0.34, 0.8], [-0.14, 0.81], [-0.06, 0.765], [-0.2, 0.72], [-0.3, 0.74]], 5e-3], ["G", ln([[-0.3, 0.765], [-0.16, 0.775]], 8e-3), 9e-3], ["K", ln([[-0.84, 0.82], [-0.6, 0.77], [-0.4, 0.745]], 5e-3), 4e-3], ["K", ln([[0.4, 0.94], [0.48, 0.75], [0.55, 0.6]], 5e-3), 4e-3], ["K", [[0.02, 0.27], [0.2, 0.3], [0.3, 0.36], [0.34, 0.3], [0.2, 0.22], [0.04, 0.21]], 6e-3], ["K", [[0.58, 0.62], [0.72, 0.69], [0.69, 0.63], [0.6, 0.57]], 5e-3]],
@@ -3980,6 +4005,7 @@ fit();
       return crease(g);
     };
     SPEC.push({ k: "sniper", acc: "#ff2fb4", rim: "blk", spr: "blk", fork: "blk", num: "155", word: "SNIPER", m: { hx: 0.3, hb: 1.05, gz: 0.33, ty: 0.99, can: 0, lamp: [0.69, 0.83], seat: 0.86 } }, { k: "raider", acc: "#f2f2ef", rim: "wht", spr: "gold", fork: "blk", num: "150", word: "RAIDER R150", m: { hx: 0.3, hb: 1.07, gz: 0.33, ty: 0.99, can: 1, lamp: [0.6, 0.88], seat: 0.88 } }, { k: "rusi", acc: "#ffe13a", rim: "chrome", spr: "chrome", fork: "chrome", num: "125", word: "RUSI", m: { hx: 0.32, hb: 1.12, gz: 0.33, ty: 0.95, can: 2, seat: 0.87, old: 1 } }, { k: "ninja", acc: "#1747d8", rim: "blk", spr: "red", fork: "gold", num: "10", word: "Ninja", m: { hx: 0.36, hb: 0.99, gz: 0.29, ty: 1.08, can: 3, lamp: [0.8, 0.85], seat: 0.88, big: 1 } }, { k: "giorno", acc: "#3c4048", rim: "brz", spr: "blk", fork: "blk", num: "125", word: "GIORNO+" });
+    SPEC.push({ k: "mio", acc: "#7ff0d0", rim: "blk", spr: "blk", fork: "blk", num: "125", word: "MIO" }, { k: "wave", acc: "#1d62d6", rim: "sky", spr: "red", fork: "met", num: "125", word: "WAVE" });
     MM.brz = mat("#6f4f3a", 0.35, 0.6);
     MM.wht = mat("#f1f2f0", 0.35, 0.1);
     MM.eng = mat("#23262a", 0.5, 0.55);
@@ -4583,7 +4609,8 @@ fit();
       G.piv = piv;
       G.in_ = in_;
       G.add(tilt);
-      const sp = SPEC[bi], L = [], k = b.wb / 1.35, l = b.lift * 0.4, ax = b.wb / 2, R0 = b.r + 0.01, paint = live ? new T.MeshPhysicalMaterial({ color: C(col), roughness: 0.34, metalness: 0.28, clearcoat: 1, clearcoatRoughness: 0.06, envMapIntensity: 1.15 }) : mat(col, 0.2, 0.2, { envMapIntensity: 1.25 }), M = { P: paint, R: MM.red, A: mat(sp.acc, 0.3, 0.1), W: MM.wht, G: MM.grey, H: MM.head, N: MM.lens, B: MM.blk, K: MM.gloss, S: MM.blk };
+      const sp = SPEC[bi], L = [], k = b.wb / 1.35, l = b.lift * 0.4, ax = b.wb / 2, R0 = b.r + 0.01, paint = live ? new T.MeshPhysicalMaterial({ color: C(col), roughness: 0.34, metalness: 0.28, clearcoat: 1, clearcoatRoughness: 0.06, envMapIntensity: 1.15 }) : mat(col, 0.2, 0.2, { envMapIntensity: 1.25 }), M = { P: paint, R: MM.red, A: mat(sp.acc, 0.3, 0.1), W: MM.wht, G: MM.grey, H: MM.head, N: MM.lens, B: MM.blk, K: MM.gloss, S: MM.blk, O: MM.amber, V: MM.silv || (MM.silv = mat("#c3c8ce", 0.28, 0.35)) };
+      const wv = sp.k === "wave", mi = sp.k === "mio";
       const rd = b.round, wx = b.k === "xmax" ? 1.05 : 1, flat = /rusi|raider/.test(sp.k), maxi = /nmax|xmax|adv/.test(sp.k), crisp = !/giorno|rusi/.test(sp.k), shp = (x2, y = 0.7) => (1 - (maxi ? 0.74 : 0.6) * ss(maxi ? 0.26 : 0.4, 0.86, x2)) * (1 - 0.5 * ss(-0.42, -0.86, x2)) * (flat ? 1 : 1 - ss(0.12, 0.34, x2) * ((maxi ? 0.5 : 0.36) * ss(0.8, 1.1, y) + (sp.k === "giorno" ? 0.16 : 0.34) * ss(0.62, 0.22, y)));
       const SEATX = [], SRF = [], msh = live ? 0.042 : 0.11;
       const panel = (m, w, pts) => {
@@ -4720,16 +4747,39 @@ fit();
           if (LV) {
             rod(L, [hx - 0.02, hb + 3e-3, z * 0.26], [hx - 0.045, hb + 5e-3, z * 0.35], 0.0205, LV);
           }
-          if (!bare && sp.k !== "giorno") {
-            const lx = (sp.k === "click" ? 0.62 : 0.66) * k, ly = (sp.k === "adv" ? 0.89 : sp.k === "click" ? 0.77 : 0.8) + l;
+          if (!bare && sp.k !== "giorno" && !wv) {
+            const lx = (mi ? 0.555 : sp.k === "click" ? 0.62 : 0.66) * k, ly = (sp.k === "adv" ? 0.89 : sp.k === "click" ? 0.77 : mi ? 0.73 : 0.8) + l;
             L.push([SPH, M4(lx + 0.03, ly - 0.07, z * 0.08, z * -0.5, 0.05, 8e-3, 0.03, 0, -0.9), MM.amber]);
           }
           bx(L, [-0.43 * k, R0 + 0.03, z * 0.085], 0.5 * k, 0.05, 0.025, z > 0 ? MM.chrome : MM.rail, 0.04);
           rod(L, [-0.35 * k, R0 + 0.13, z * 0.085], [-ax + 0.03, R0 + 0.03, z * 0.085], 0.013, z > 0 ? MM.chrome : MM.rail);
           bx(L, [-0.12 * k, 0.36 + l, z * 0.17], 0.09, 0.02, 0.05, MM.gold, 0.1);
         }
-        bx(L, [-0.3 * k, 0.33 + l * 0.5, 0], 0.3, 0.2, 0.2, MM.rail);
-        {
+        if (wv) {
+          rod(L, [-0.1 * k, 0.31, -0.13], [-0.1 * k, 0.31, 0.13], 0.085, up.c ? MM.red : MM.gloss);
+          rod(L, [-0.24 * k, 0.31, -0.115], [-0.24 * k, 0.31, 0.115], 0.075, MM.met);
+          bx(L, [-0.17 * k, 0.3, 0], 0.2, 0.14, 0.2, MM.met);
+          rod(L, [-0.04 * k, 0.32, 0], [0.13 * k, 0.37, 0], 0.06, MM.met);
+          for (let i = 0; i < 5; i++) rod(L, [(-0.01 + i * 0.028) * k, 0.33 + i * 8e-3, 0], [(-2e-3 + i * 0.028) * k, 0.332 + i * 8e-3, 0], 0.078, MM.rail);
+          rod(L, [0.13 * k, 0.37, 0], [0.17 * k, 0.382, 0], 0.055, MM.gloss);
+          rod(L, [-0.2 * k, 0.34, -0.1], [-ax, R0 + 0.045, -0.085], 9e-3, MM.met);
+          rod(L, [-0.2 * k, 0.28, -0.1], [-ax, R0 - 0.045, -0.085], 9e-3, MM.met);
+          rod(L, [-ax, R0, -0.1], [-ax, R0, -0.07], 0.07, MM.met);
+          rod(L, [-0.1 * k, 0.31, 0.131], [-0.1 * k, 0.31, 0.139], 0.05, MM.red);
+          if (!bare) {
+            const A = [[0.44, 0.875, 0.17], [0.82, 0.875, 0.17], [0.82, 0.875, -0.17], [0.44, 0.875, -0.17]].map((q) => [q[0] * k, q[1], q[2]]), Z = [[0.48, 0.69, 0.13], [0.78, 0.69, 0.13], [0.78, 0.69, -0.13], [0.48, 0.69, -0.13]].map((q) => [q[0] * k, q[1], q[2]]), mid = (a, b2, t2) => a.map((v, i) => lerp(v, b2[i], t2));
+            for (let i = 0; i < 4; i++) {
+              const j = (i + 1) % 4;
+              rod(L, A[i], A[j], 8e-3, MM.blk);
+              rod(L, Z[i], Z[j], 5e-3, MM.blk);
+              for (const t2 of [0.22, 0.44, 0.66, 0.84]) rod(L, mid(Z[i], A[i], t2), mid(Z[j], A[j], t2), 28e-4, MM.blk);
+              for (let q = 0; q < 7; q++) rod(L, mid(Z[i], Z[j], q / 7), mid(A[i], A[j], q / 7), 28e-4, MM.blk);
+            }
+            for (let q = 1; q < 6; q++) rod(L, mid(Z[0], Z[1], q / 6), mid(Z[3], Z[2], q / 6), 28e-4, MM.blk);
+            for (const z of [-1, 1]) rod(L, [0.5 * k, 0.69, z * 0.08], [0.45 * k, 0.8, z * 0.06], 8e-3, MM.rail);
+          }
+        } else bx(L, [-0.3 * k, 0.33 + l * 0.5, 0], 0.3, 0.2, 0.2, MM.rail);
+        if (!wv) {
           const hull = (x0, r0, x1, r1) => {
             const o = [];
             for (let i = 0; i <= 8; i++) {
@@ -4747,9 +4797,9 @@ fit();
           for (const [x2, y] of [[-ax + 0.02, 0.075], [-ax + 0.02, -0.055], [-0.42 * k, 0.1], [-0.42 * k, -0.07], [-0.2 * k, 0.12], [-0.2 * k, -0.075], [-0.11 * k, 0.02]]) rod(L, [x2, R0 + 0.015 + y, -0.155], [x2, R0 + 0.015 + y, -0.14], 8e-3, MM.chrome);
           for (let i = 0; i < 5; i++) bx(L, [-0.36 * k + i * 0.03, R0 + 0.03, -0.158], 7e-3, 0.075, 6e-3, MM.rail, 0.35);
         }
-        bx(L, [-0.27 * k, 0.36, 0.13], 0.2, 0.2, 0.05, up.c ? MM.red : MM.blk);
-        if (up.c) ball(L, [-0.31 * k, 0.36, 0.158], 0.07, up.c > 1 ? MM.gold : MM.met, 1, 1, 0.22);
-        for (let i = 0; i < 7; i++) bx(L, [-0.27 * k, 0.28 + i * 0.026, 0.157], 0.17, 6e-3, 4e-3, MM.met);
+        if (!wv) bx(L, [-0.27 * k, 0.36, 0.13], 0.2, 0.2, 0.05, up.c ? MM.red : MM.blk);
+        if (up.c && !wv) ball(L, [-0.31 * k, 0.36, 0.158], 0.07, up.c > 1 ? MM.gold : MM.met, 1, 1, 0.22);
+        if (!wv) for (let i = 0; i < 7; i++) bx(L, [-0.27 * k, 0.28 + i * 0.026, 0.157], 0.17, 6e-3, 4e-3, MM.met);
         rod(L, [-0.27 * k, 0.46, 0.13], [-0.27 * k, 0.49, 0.13], 0.022, MM.met);
         const ty = (sp.k === "aerox" ? 0.94 : sp.k === "xmax" ? 0.93 : sp.k === "adv" ? 0.89 : sp.k === "nmax" ? 0.865 : 0.86) + l, tx2 = (sp.k === "nmax" ? -0.885 : -0.8) * k;
         L.push([SPH, M4(tx2 + 0.012, ty - 0.022, 0, 0, 0.05, 0.034, 0.1, 0, -0.15), MM.lens]);
@@ -4767,13 +4817,13 @@ fit();
           bx(L, [-0.985 * k, 0.55 + l, 0], 6e-3, 0.116, 0.204, MM.blk, -0.42);
         }
         bx(L, [-0.95 * k, 0.61 + l, 0], 0.03, 0.03, 0.07, MM.tail, 0.5);
-        const hi = sp.k === "click" ? 0.06 : 0, e0 = [-0.55 * k, 0.33 + hi, 0.2];
-        e1 = [-0.95 * k, 0.55 + hi, 0.23];
+        const hi = sp.k === "click" ? 0.06 : 0, e0 = wv ? [-0.3 * k, 0.215, 0.18] : [-0.55 * k, 0.33 + hi, 0.2];
+        e1 = wv ? [-0.9 * k, 0.345, 0.2] : [-0.95 * k, 0.55 + hi, 0.23];
         rod(L, [-0.12 * k, 0.2, 0.1], [-0.3 * k, 0.2, 0.16], 0.02, MM.met);
-        rod(L, [-0.3 * k, 0.2, 0.16], e0, 0.022, MM.met, 0.038);
-        const pp_ = up.p || 0, can = [MM.ti, MM.met, MM.blk, MM.blue || (MM.blue = mat("#4a63d8", 0.2, 0.9))][pp_];
+        rod(L, [wv ? -0.2 * k : -0.3 * k, 0.2, 0.16], e0, 0.022, MM.met, 0.038);
+        const pp_ = up.p || 0, can = [wv ? MM.chrome : MM.ti, MM.met, MM.blk, MM.blue || (MM.blue = mat("#4a63d8", 0.2, 0.9))][pp_];
         if (PX) pipeL(L, PX, e0, e1, pp_);
-        else if (sp.k === "giorno" && !pp_) {
+        else if ((sp.k === "giorno" || mi) && !pp_) {
           rod(L, e1, e0, 0.07, MM.blk, 0.055);
           ball(L, e1, 0.066, MM.blk, 0.5, 1, 1);
           bx(L, [lerp(e0[0], e1[0], 0.5), lerp(e0[1], e1[1], 0.5) + 0.02, e1[2] + 0.045], 0.36, 0.1, 0.03, MM.blk, -0.5);
@@ -4885,11 +4935,15 @@ fit();
           stick(0.4, 0.75, 0.15, 0.09, -0.1, 0.18, 0.52, 0.94, dm);
         }
       } else if (TK) for (const t2 of TK) stick(...t2, 0, 1, tik());
+      else if (mi) {
+        stick(-0.5, 0.735, 0.17, 0.05, -0.3, 0.12, 0, 0.25, dm);
+        stick(0.4, 0.53, 0.1, 0.04, 0.1, 0.19, 0.52, 0.94, dm);
+      } else if (wv) stick(-0.62, 0.72, 0.22, 0.05, -0.42, 0.1, 0, 0.25, dm);
       else {
         stick(-0.6, 0.88, 0.17, 0.036, -0.3, 0.1, 0, 0.25, dm);
         stick(0.1, 0.42, 0.22, 0.036, 0, 0.157, 0.25, 0.37, dm);
       }
-      if (!mo && !bare && sp.k !== "giorno") stick(...{ click: [0.52, 0.64, 0.12, 0.078, 0, 0.187], aerox: [0.55, 0.68, 0.17, 0.11, -0.1, 0.232], nmax: [0.47, 0.55, 0.11, 0.072, 0, 0.222], adv: [0.5, 0.7, 0.12, 0.08, 0, 0.227], xmax: [0.36, 0.83, 0.14, 0.09, 0, 0.232] }[sp.k], 0.52, 0.94, dm);
+      if (!mo && !bare && !/giorno|mio|wave/.test(sp.k)) stick(...{ click: [0.52, 0.64, 0.12, 0.078, 0, 0.187], aerox: [0.55, 0.68, 0.17, 0.11, -0.1, 0.232], nmax: [0.47, 0.55, 0.11, 0.072, 0, 0.222], adv: [0.5, 0.7, 0.12, 0.08, 0, 0.227], xmax: [0.36, 0.83, 0.14, 0.09, 0, 0.232] }[sp.k], 0.52, 0.94, dm);
       const RO = { rider, look: clook(x.k), l, hm: hel !== null ? hel : live ? save.hel : (rider * 4 + bi + 1) % 9 };
       const h0 = l + 0.02, HB = [hx - 0.04, hb + 0.01, 0.3], POSE = [
         { pel: [-0.25, 0.95 + h0, 0], hip: [-0.27, 0.98 + h0, 0], nk: [0, 1.43 + h0, 0], hd0: [0.09, 0.25], el: [0.05, 1.17 + h0, 0.33], hd: HB, leg: [-0.23, 0.95 + h0, 0.1], kn: [0.2 * k, 0.87 + h0, 0.2], ft: [0.13 * k, 0.4 + l, 0.19], sh: 1 },
@@ -5051,7 +5105,7 @@ fit();
           for (const o of [-0.24, 0.24]) sp_(a + o * 0.5, 0.035, a + o, RI, 0, 0, 0.017, 0.022);
           sp_(a - 0.2, RI * 0.72, a + 0.2, RI * 0.72, 0, 0, 0.011, 0.011);
         }
-        else if (WP.k === 5 || mo && mo.old) for (let i = 0; i < 36; i++) {
+        else if (WP.k === 5 || mo && mo.old || wv && !WP.k) for (let i = 0; i < 36; i++) {
           const a = i * 0.1745, s = i % 2 ? 1 : -1, q = a + (i % 4 < 2 ? 0.5 : -0.5);
           rod(W2, [Math.cos(q) * 0.03, Math.sin(q) * 0.03, s * 0.035], [Math.cos(a) * (R0 - tb2 * 1.6), Math.sin(a) * (R0 - tb2 * 1.6), s * 6e-3], 24e-4, WP.k ? rm : MM.chrome);
         }
@@ -5132,7 +5186,7 @@ fit();
       return { m, len, w: len > 7 ? 2.3 : 2, dir: i % 2 ? 1 : -1, s: 0, v: 0, near: 0 };
     });
     let mode = "garage", intro = 0, spot = "", capT = 0, me = null, rid = [], t = 0, cd = 0, show = null, sayT = 0, acc = 0, last = 0;
-    const key = { l: 0, r: 0, b: 0, n: 0, g: 0, s: 0 };
+    const key = { l: 0, r: 0, b: 0, n: 0, g: 0, s: 0, f: 0 };
     const stat_ = (b, u, f) => {
       let A = 1, V = 1, Gr = 1;
       if (f) {
@@ -5519,7 +5573,8 @@ fit();
     };
     $("bigx").onclick = () => $("big").hidden = true;
     if (FRAMED) $("bigs").hidden = true;
-    const I_D = 3.6, I_R = 1.15, I_E = 2.4;
+    const I_D = 3.6, I_E = 2.4;
+    let I_R = 1.15;
     let INTRO = 0, iAt = -1;
     const NR = () => rid.length + 1, gridOf = (i) => i < rid.length ? rid[rid.length - 1 - i] : me;
     function intro_() {
@@ -5585,6 +5640,7 @@ fit();
       });
       cars.forEach((c) => respawn(c, 60, 1));
       mood(MOODS[save.mo]);
+      I_R = NR() > 6 ? 0.72 : 1.15;
       INTRO = I_D + I_R * NR() + I_E;
       intro = calm && !net_() ? 0 : INTRO;
       $("skp").hidden = net_();
@@ -5592,7 +5648,7 @@ fit();
       mode = "race";
       t = 0;
       cd = 3.6;
-      key.l = key.r = key.b = key.n = key.g = key.s = 0;
+      key.l = key.r = key.b = key.n = key.g = key.s = key.f = 0;
       camP = null;
       spot = "";
       ui();
@@ -6087,7 +6143,7 @@ fit();
       const res = () => {
         outro.done = 1;
         $("pod").hidden = true;
-        dialog(["1st place", "2nd place", "3rd place", "4th place", "5th place", "6th place"][p - 1], `Time ${clock(t)}
+        dialog(nth(p) + " place", `Time ${clock(t)}
 Prize ${peso(won)}
 Coins collected ${got}${me.cash ? `, on the road ${me.cash < 0 ? "-" : "+"}${peso(Math.abs(me.cash))}` : ""}
 You now have ${peso(save.cash)}`, "Race again");
@@ -6291,6 +6347,50 @@ You now have ${peso(save.cash)}`, "Race again");
       o.start();
       o.stop(n + l);
     };
+    let popB = null;
+    const pipeK = (u, f) => clamp(((u == null ? void 0 : u.p) || 0) + ((f == null ? void 0 : f.x) | 0) % 5 * 0.55, 0, 5), pop = (k, v = 1) => {
+      if (!ac || save.mute || v < 0.03) return;
+      if (!popB) {
+        popB = ac.createBuffer(1, ac.sampleRate * 0.11 | 0, ac.sampleRate);
+        const a = popB.getChannelData(0);
+        for (let i = 0; i < a.length; i++) a[i] = (Math.random() * 2 - 1) * Math.exp(-i / a.length * 6.5);
+      }
+      const n = ac.currentTime, s = ac.createBufferSource(), f = ac.createBiquadFilter(), g = ac.createGain(), o = ac.createOscillator(), h = ac.createGain();
+      s.buffer = popB;
+      s.playbackRate.value = 1.15 - k * 0.09 + rnd(-0.08, 0.08);
+      f.type = "bandpass";
+      f.frequency.value = 2100 - k * 260 + rnd(-150, 150);
+      f.Q.value = 0.55;
+      g.gain.value = v * (0.3 + k * 0.085);
+      s.connect(f).connect(g).connect(out);
+      s.start();
+      o.type = "triangle";
+      o.frequency.setValueAtTime(210 - k * 18, n);
+      o.frequency.exponentialRampToValueAtTime(48, n + 0.07);
+      h.gain.setValueAtTime(v * (0.2 + k * 0.05), n);
+      h.gain.exponentialRampToValueAtTime(1e-3, n + 0.085);
+      o.connect(h).connect(out);
+      o.start(n);
+      o.stop(n + 0.09);
+    };
+    const rapid = (r, g, on, k, v, dt, boost) => {
+      r.rt = (r.rt || 0) - dt;
+      if (r.left > 0 && !on) on = 1;
+      if (on && r.rt <= 0) {
+        r.rt = rnd(0.055, 0.085);
+        r.rf = 0.045;
+        if (r.left > 0) r.left--;
+        pop(k, v);
+      }
+      r.rf = (r.rf || 0) - dt;
+      const fl = r.rf > 0;
+      if (g.flame) {
+        g.flame.material.color.set(boost && !fl ? "#9fd8ff" : "#ff9a3c");
+        g.flame.visible = !!boost || fl;
+        if (fl) g.flame.scale.set(rnd(0.5, 1.1) + k * 0.07, rnd(0.8, 1.7), rnd(0.8, 1.7));
+        else g.flame.scale.set(rnd(0.7, 1.4), 1, 1);
+      }
+    };
     const thud = (l, v) => {
       if (!ac || save.mute) return;
       const b = ac.createBuffer(1, ac.sampleRate * l, ac.sampleRate), a = b.getChannelData(0);
@@ -6344,7 +6444,7 @@ You now have ${peso(save.cash)}`, "Race again");
         });
         $("stats").innerHTML = UPS.map(([k, n]) => {
           const c = COST[u[k]];
-          return `<button data-u="${k}" aria-label="${n}, level ${u[k]} of 3${c ? ", upgrade for " + peso(c) : ", maxed out"}" ${!own || !c || save.cash < c ? "disabled" : ""}><svg viewBox="0 0 24 24"><path d="${ICON[k]}"/></svg>${n}<i>${[0, 1, 2].map((i) => `<b class="${i < u[k] ? "on" : ""}"></b>`).join("")}</i><small>${c ? peso(c) : "Max"}</small></button>`;
+          return `<button data-u="${k}" aria-label="${n}, level ${u[k]} of 3${c ? ", upgrade for " + peso(c) : ", maxed out"}" ${!own || !c ? "disabled" : save.cash < c ? 'aria-disabled="true"' : ""}><svg viewBox="0 0 24 24"><path d="${ICON[k]}"/></svg>${n}<i>${[0, 1, 2].map((i) => `<b class="${i < u[k] ? "on" : ""}"></b>`).join("")}</i><small>${c ? peso(c) : "Max"}</small></button>`;
         }).join("");
         $("sts").innerHTML = STAGES.map((e, i) => {
           var _a3;
@@ -6543,7 +6643,7 @@ You now have ${peso(save.cash)}`, "Race again");
         wake();
         tone(700, 0.15);
         garage();
-      }
+      } else if (c) toast("You need " + peso(c - save.cash) + " more");
     };
     let cTab = "k";
     const own_ = (s, i) => s === "k" ? save.inv.c.includes(i) : !i || !PART[s].o[i].p || save.inv.p.includes(s + i), conF = (i) => ({ ...Object.fromEntries(SLOT.map((s) => [s, 0])), ...CON[i].f, k: i });
@@ -6782,11 +6882,11 @@ You now have ${peso(save.cash)}`, "Race again");
         musicUi();
         $("pmu").style.display = "";
         clipEl == null ? void 0 : clipEl.pause();
-        dialog("Paused", VW.tc ? "Hold the screen or Gas to go. Let go to slow down." : "Hold W for gas. Skills 1, 2, 3. Song N. Camera C.", "Keep racing");
+        dialog("Paused", VW.tc ? "Hold the screen or Gas to go. Let go to slow down." : "Hold W for gas. Skills 1, 2, 3. Rapid fire R. Song N. Camera C.", "Keep racing");
       } else if (mode === "pause") $("d1").click();
     };
     $("pz").onclick = pause;
-    const KM = { ArrowLeft: "l", KeyA: "l", ArrowRight: "r", KeyD: "r", ArrowDown: "b", KeyS: "b", Space: "n", ShiftLeft: "n", ArrowUp: "g", KeyW: "g" };
+    const KM = { ArrowLeft: "l", KeyA: "l", ArrowRight: "r", KeyD: "r", ArrowDown: "b", KeyS: "b", Space: "n", ShiftLeft: "n", ArrowUp: "g", KeyW: "g", KeyR: "f", KeyF: "f" };
     addEventListener("keydown", (e) => {
       if (/^(whi|nco)$/.test(e.target.id)) return;
       if (mode === "race" && /^(Digit|Numpad)[123]$/.test(e.code) && !e.repeat) return trick(+e.code.slice(-1));
@@ -6876,10 +6976,44 @@ You now have ${peso(save.cash)}`, "Race again");
       }
     };
     addEventListener("blur", () => {
-      key.l = key.r = key.b = key.n = key.g = key.s = 0;
+      key.l = key.r = key.b = key.n = key.g = key.s = key.f = 0;
       if (mode === "race") pause();
     });
     let gasId = -1;
+    {
+      const dn = /* @__PURE__ */ new Map();
+      let at0 = 0, el0 = null;
+      addEventListener("pointerdown", (e) => {
+        var _a3, _b2;
+        const b = (_b2 = (_a3 = e.target).closest) == null ? void 0 : _b2.call(_a3, "button");
+        if (b && e.pointerType === "touch") dn.set(e.pointerId, [b, e.isPrimary, gasId >= 0 || dn.size > 0]);
+      }, true);
+      addEventListener("pointercancel", (e) => dn.delete(e.pointerId), true);
+      addEventListener("pointerup", (e) => {
+        const a = dn.get(e.pointerId);
+        dn.delete(e.pointerId);
+        if (!a || a[0].dataset.k || a[0].disabled || a[1] && !a[2]) return;
+        const r = a[0].getBoundingClientRect();
+        if (e.clientX < r.left - 12 || e.clientX > r.right + 12 || e.clientY < r.top - 12 || e.clientY > r.bottom + 12) return;
+        el0 = a[0];
+        at0 = performance.now();
+        a[0].click();
+      }, true);
+      addEventListener("click", (e) => {
+        if (e.isTrusted && el0 && performance.now() - at0 < 600 && el0.contains(e.target)) {
+          e.stopPropagation();
+          e.preventDefault();
+          el0 = null;
+        }
+      }, true);
+    }
+    let toT = 0;
+    const toast = (m) => {
+      $("toast").textContent = m;
+      $("toast").hidden = false;
+      clearTimeout(toT);
+      toT = setTimeout(() => $("toast").hidden = true, 2200);
+    };
     const gasUp = (e) => {
       if (e.pointerId === gasId) {
         key.s = 0;
@@ -7378,11 +7512,21 @@ You now have ${peso(save.cash)}`, "Race again");
         me.wasC = me.crash > 0;
         me.g.visible = !(me.safe > 0 && me.safe * 8 % 2 < 1);
         f = me.g.position;
-        me.g.flame.visible = !!me.boost && me.crash <= 0;
-        me.g.flame.scale.x = rnd(0.7, 1.4);
+        {
+          const ok = mode === "race" && me.crash <= 0 && intro <= 0, gas = key.g || key.s;
+          if (ok && me.gz && !gas && me.v > 15 && pipeK(save.up[view], save.fit[view]) > 0) me.left = 2 + Math.random() * 3 | 0;
+          me.gz = gas;
+          rapid(me, me.g, ok && key.f, pipeK(save.up[view], save.fit[view]), ok ? 1 : 0, ok ? dt : 0, me.boost && me.crash <= 0);
+        }
         me.g.wheels.forEach((w) => w.rotation.z -= me.v * dt / 0.33);
         rid.forEach((r) => {
+          var _a4;
           if (r.net && mode === "done" && !outro) netMove(r, dt);
+          if (r.net) {
+            const d = Math.abs(r.s - me.s);
+            if (d < 90) rapid(r, r.g, ((_a4 = r.a) == null ? void 0 : _a4[6]) && !r.gone, r.pk_ || 0, 1 - d / 90, dt, 0);
+            else r.g.flame.visible = false;
+          }
           if (r.g.pose && r.net) {
             const k = ss(0, 1, r.ta) + "|" + r.k;
             if (k !== r.pk) {
@@ -7564,14 +7708,14 @@ You now have ${peso(save.cash)}`, "Race again");
           {
             const e = $("map").children;
             for (let i = 0; i < e.length - 1; i++) {
-              const x = i < 5 ? rid[i] : me, c = e[i < 5 ? i + 1 : 7];
+              const x = i < 9 ? rid[i] : me, c = e[i < 9 ? i + 1 : 11];
               if (c) c.style.display = x && !x.gone ? "" : "none";
               if (x && c) {
                 const m = mapAt(clamp(x.s, 0, LEN));
                 c.setAttribute("cx", m[0]);
                 c.setAttribute("cy", m[1]);
               }
-              if (i > 5) break;
+              if (i >= 9) break;
             }
           }
           tx("place", ((_a3 = LM.filter((p) => p[0] <= me.s + 1).pop()) == null ? void 0 : _a3[1]) || "");
@@ -8504,7 +8648,7 @@ You now have ${peso(save.cash)}`, "Race again");
       for (const v of VO.inn.values()) if (v.stuck) v.el.play().then(() => v.stuck = 0).catch(() => {
       });
     });
-    const PRE = "tch-racing-kamote-", TMC = ["#ff4b57", "#2f8bff"], TN = ["Red", "Blue"], MAXP = 6;
+    const PRE = "tch-racing-kamote-", TMC = ["#ff4b57", "#2f8bff"], TN = ["Red", "Blue"], MAXP = 10, nth = (n) => n + (n % 10 === 1 && n !== 11 ? "st" : n % 10 === 2 && n !== 12 ? "nd" : n % 10 === 3 && n !== 13 ? "rd" : "th");
     let netMsg = "", wantRoom = "";
     const net_ = () => !!(net && net.race && !net.race.q), now_ms = () => performance.now();
     const int_ = (v, a, b) => clamp(Math.round(+v) || 0, a, b), num_ = (v, a, b) => clamp(Number.isFinite(+v) ? +v : 0, a, b);
@@ -8682,7 +8826,7 @@ You now have ${peso(save.cash)}`, "Race again");
     };
     function gotState(id, a) {
       if (!Array.isArray(a) || !(net == null ? void 0 : net.race)) return;
-      const v = [num_(a[0], 0, 2e4), num_(a[1], -6, 6), num_(a[2], 0, 90), num_(a[3], -1.6, 1.6), int_(a[4], 0, 3), a[5] ? 1 : 0];
+      const v = [num_(a[0], 0, 2e4), num_(a[1], -6, 6), num_(a[2], 0, 90), num_(a[3], -1.6, 1.6), int_(a[4], 0, 3), a[5] ? 1 : 0, a[6] ? 1 : 0];
       net.race.S[id] = v;
       const r = rid.find((r2) => r2.id === id);
       if (r) {
@@ -8737,7 +8881,7 @@ You now have ${peso(save.cash)}`, "Race again");
     }
     function mySend() {
       if (!net_() || !me || !net.race.on) return;
-      const a = [+me.s.toFixed(2), +me.d.toFixed(2), mode === "race" ? +me.v.toFixed(2) : 0, +me.lean.toFixed(2), trk, me.crash > 0 ? 1 : 0];
+      const a = [+me.s.toFixed(2), +me.d.toFixed(2), mode === "race" ? +me.v.toFixed(2) : 0, +me.lean.toFixed(2), trk, me.crash > 0 ? 1 : 0, key.f ? 1 : 0];
       if (net.host) net.race.S.host = a;
       else up_({ t: "s", a });
     }
@@ -8901,7 +9045,7 @@ You now have ${peso(save.cash)}`, "Race again");
         g.add(tg);
         g.tag = tg;
         S.add(g);
-        rid.push({ n: p.n, g, x, j: p.j, h: p.h, b: p.b, id: p.id, tm: p.tm, net: 1, ...pos(k), v: 0, top: 38, lean: 0, fin: 0, ta: 0, k: 1 });
+        rid.push({ n: p.n, g, x, pk_: pipeK(p.u, p.f), j: p.j, h: p.h, b: p.b, id: p.id, tm: p.tm, net: 1, ...pos(k), v: 0, top: 38, lean: 0, fin: 0, ta: 0, k: 1 });
       });
       rid.sort((a, b) => b.s - a.s);
     }
@@ -8973,7 +9117,7 @@ You now have ${peso(save.cash)}`, "Race again");
       engine(0);
       endDrag();
       $("dlg").hidden = true;
-      let head = ["1st place", "2nd place", "3rd place", "4th place", "5th place", "6th place"][p - 1];
+      let head = nth(p) + " place";
       if (R_.tm) {
         const av = (k) => {
           const q = all.map((a, i) => a.tm === k ? i : -1).filter((i) => i >= 0);
@@ -8984,7 +9128,7 @@ You now have ${peso(save.cash)}`, "Race again");
       const res = () => {
         outro.done = 1;
         $("pod").hidden = true;
-        dialog(head, `You: ${["1st", "2nd", "3rd", "4th", "5th", "6th"][p - 1]}, prize ${peso(won)}
+        dialog(head, `You: ${nth(p)}, prize ${peso(won)}
 You now have ${peso(save.cash)}`, "Back to the room");
         showShots();
         stand(all);
@@ -9024,6 +9168,7 @@ You now have ${peso(save.cash)}`, "Back to the room");
       $("nh").hidden = !!net;
       $("nr").hidden = !net;
       if (!net) return;
+      $("npl").classList.toggle("many", net.pl.length > 6);
       $("ncd").textContent = net.code;
       $("nvs").textContent = vs();
       $("npl").innerHTML = net.pl.map((p) => `<button data-id="${esc(p.id)}" ${p.id === net.id && net.tm ? "" : "disabled"} style="${net.tm ? `box-shadow:inset 6px 0 ${TMC[p.tm]}` : ""}"><b>${esc(p.n)}${p.id === net.id ? " (you)" : ""}${p.mic ? ' <em class="mi">Mic on</em>' : ""}</b><span>${BIKES[p.b].n}${net.tm ? ", " + TN[p.tm] + " team" : ""}${p.id === "host" ? ", room maker" : ""}</span></button>`).join("") + (net.pl.length < MAXP ? `<p>${net.pl.length < 2 ? "Waiting for friends to type the code..." : "You can still add " + (MAXP - net.pl.length) + " more"}</p>` : "");
@@ -9223,7 +9368,9 @@ You now have ${peso(save.cash)}`, "Back to the room");
     { n: "Raider R150", sub: "Fast on the straights", price: 35e3, top: 40, acc: 10.1, grip: 1.1, col: "#17181b", wb: 1.28, r: 0.29, tube: 0.05, tr: 0.06, w: 0.2, round: 0, screen: 0, lift: 0, tun: 0, tail: 0 },
     { n: "Rusi", sub: "Classic and full of pogi points", price: 8e3, top: 32.5, acc: 8.3, grip: 1, col: "#7a5fc4", wb: 1.26, r: 0.29, tube: 0.036, tr: 0.04, w: 0.2, round: 1, screen: 0, lift: 0, tun: 0, tail: 0 },
     { n: "Ninja ZX-10R", sub: "The big bike. Can you earn it?", price: 5e5, top: 53, acc: 14.5, grip: 1.36, col: "#4fc91f", wb: 1.45, r: 0.305, tube: 0.066, tr: 0.098, w: 0.3, round: 0, screen: 0.3, lift: 0, tun: 0, tail: 0 },
-    { n: "Giorno", sub: "Retro and all pogi", price: 2e4, top: 33.5, acc: 8.7, grip: 1.1, col: "#9bbbe9", wb: 1.34, r: 0.27, tube: 0.062, w: 0.25, round: 1, screen: 0, lift: 0, tun: 0, tail: 0 }
+    { n: "Giorno", sub: "Retro and all pogi", price: 2e4, top: 33.5, acc: 8.7, grip: 1.1, col: "#9bbbe9", wb: 1.34, r: 0.27, tube: 0.062, w: 0.25, round: 1, screen: 0, lift: 0, tun: 0, tail: 0 },
+    { n: "Mio i125", sub: "Light, sharp and easy to ride", price: 1e4, top: 32, acc: 8.3, grip: 1.05, col: "#12a9b8", wb: 1.26, r: 0.285, tube: 0.045, w: 0.22, round: 0, screen: 0, lift: 0, tun: 0, tail: 0 },
+    { n: "Wave 125", sub: "With a basket for the pasalubong", price: 14e3, top: 34.5, acc: 8.9, grip: 1.04, col: "#b4b9c0", wb: 1.25, r: 0.285, tube: 0.034, w: 0.2, round: 1, screen: 0, lift: 0, tun: 0, tail: 0 }
   ];
   const COLS = ["#e8204e", "#0b57d0", "#e79ac6", "#7d838b", "#1a1c20", "#6fd3a8", "#5b3fd0", "#4fc91f", "#a9c4ec", "#f1f0ea", "#ffd21f", "#f2701d", "#7a1f2c", "#1f6b4a"];
   const UPS = [["e", "Engine"], ["c", "CVT"], ["p", "Pipe"], ["g", "Tires"], ["n", "Turbo"]], COST = [1500, 3500, 7e3];
