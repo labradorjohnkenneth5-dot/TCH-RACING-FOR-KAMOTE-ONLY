@@ -3,6 +3,7 @@ import re,os,json,hashlib,shutil,subprocess
 D=os.path.dirname(os.path.abspath(__file__));A=D+'/app/' if os.path.isdir(D+'/app') else os.path.dirname(D)+'/' # in the repository the site is the folder above
 S=open(D+'/index.html').read()
 if os.path.isdir(D+'/music'):shutil.copytree(D+'/music',A+'music',dirs_exist_ok=True);shutil.copy(D+'/logo.webp',A)
+shutil.copy(D+'/world.bin',A) # open world: roads and hills
 shutil.copy(D+'/peerjs.min.js',A) # friends rooms (PeerJS, MIT licence)
 S=re.sub(r'<link rel="stylesheet" href="https://fonts[^>]+>\n','',S)
 S=S.replace('https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js','three.min.js')
@@ -26,7 +27,7 @@ S=re.sub(r'(<script>)(.*?)</script>',old,S,flags=re.S)
 open(A+'index.html','w').write(S)
 open(A+'404.html','w').write('<!DOCTYPE html><meta charset="utf-8"><title>TCH Racing</title><script>location.replace("/TCH-RACING-FOR-KAMOTE-ONLY/")</script><a href="/TCH-RACING-FOR-KAMOTE-ONLY/">Open TCH Racing</a>')
 json.dump({"name":"TCH RACING (FOR KAMOTE ONLY)","short_name":"TCH Racing","description":"Race scooters on the Transcentral Highway, Cebu.","id":"./","start_url":"./","scope":"./","display":"fullscreen","orientation":"landscape","display_override":["fullscreen","standalone"],"background_color":"#2a2035","theme_color":"#2a2035","categories":["games"],"icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]},open(A+'manifest.webmanifest','w'),indent=1)
-F=sorted(f for f in os.listdir(A) if re.search(r'\.(woff2|css|png|webp|html|webmanifest|js)$',f) and f not in('sw.js','404.html'));v=hashlib.sha1(b''.join(open(A+f,'rb').read() for f in F)).hexdigest()[:10]
+F=sorted(f for f in os.listdir(A) if re.search(r'\.(woff2|css|png|webp|html|webmanifest|js|bin)$',f) and f not in('sw.js','404.html'));v=hashlib.sha1(b''.join(open(A+f,'rb').read() for f in F)).hexdigest()[:10]
 MU=sorted('music/'+f for f in os.listdir(A+'music'));mv=hashlib.sha1(b''.join(open(A+f,'rb').read() for f in MU)).hexdigest()[:10]
 open(A+'sw.js','w').write("const V='tch-%s',F=%s,M=%s,VM='tch-music-%s';\n"%(v,json.dumps(['./']+F),json.dumps(MU),mv)+"""addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(F.map(f=>new Request(f,{cache:'reload'})))).then(()=>skipWaiting())));
 addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('tch-')&&n!==V&&n!==VM).map(n=>caches.delete(n)))).then(()=>clients.claim())));
