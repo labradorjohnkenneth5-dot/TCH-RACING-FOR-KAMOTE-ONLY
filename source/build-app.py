@@ -3,6 +3,7 @@ import re,os,json,hashlib,shutil,subprocess
 D=os.path.dirname(os.path.abspath(__file__));A=D+'/app/' if os.path.isdir(D+'/app') else os.path.dirname(D)+'/' # in the repository the site is the folder above
 S=open(D+'/index.html').read()
 if os.path.isdir(D+'/music'):shutil.copytree(D+'/music',A+'music',dirs_exist_ok=True);shutil.copy(D+'/logo.webp',A)
+shutil.copy(D+'/banner.webp',A) # the pop-up banner
 shutil.copy(D+'/world.bin',A) # open world: roads and hills
 shutil.copy(D+'/peerjs.min.js',A) # friends rooms (PeerJS, MIT licence)
 S=re.sub(r'<link rel="stylesheet" href="https://fonts[^>]+>\n','',S)
